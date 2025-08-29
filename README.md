@@ -1,10 +1,12 @@
-# Sales Forecasting
-## Walmart Sales Forecasting
+# Walmart Sales Forecasting
 This repository contains a Python-based project to forecast weekly sales for Walmart stores using the Walmart Recruiting Store Sales Forecasting dataset. The solution employs time-series analysis and machine learning models like RandomForestRegressor and XGBoost to predict sales based on historical data.
 ## Overview
  **Dataset**: Walmart Recruiting Store Sales Forecasting (from Kaggle or UCI).
+ 
  **Goal**: Predict weekly sales using features like date, store, department, and holiday indicators.
+ 
  **Models**: Random Forest, XGBoost with time-based features and rolling averages.
+ 
  **Tools**: Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib.
 ## Features
 - Loads and preprocesses ZIP-compressed CSV data in Google Colab.
